@@ -25,6 +25,9 @@ jobs:
       - run: npm ci
       - run: npm run validate:content
       - run: npm run build
+      - name: Exclude custom domain from the account Pages site
+        if: github.repository == 'surjolive/surjolive.github.io'
+        run: rm -f dist/CNAME
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
