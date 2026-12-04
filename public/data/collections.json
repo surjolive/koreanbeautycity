@@ -1,0 +1,5 @@
+[
+  {"id":"daily-ritual","title":"The daily ritual","description":"Simple steps, considered together.","productIds":["kbc-demo-001","kbc-demo-002","kbc-demo-003"],"image":"/assets/categories/skincare.svg"},
+  {"id":"soft-color","title":"Soft color edit","description":"An easy introduction to everyday color.","productIds":["kbc-demo-004","kbc-demo-005"],"image":"/assets/categories/makeup.svg"},
+  {"id":"beauty-bag","title":"Beauty bag essentials","description":"The little things that travel well.","productIds":["kbc-demo-006","kbc-demo-007","kbc-demo-008"],"image":"/assets/categories/accessories.svg"}
+]

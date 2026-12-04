@@ -1,0 +1,29 @@
+name: Order request review
+description: Request a private follow-up for a locally prepared order draft.
+title: "Order request review: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Do not include your name, address, email, phone number, payment details, or the downloaded order JSON. This is only a request for maintainer follow-up, not a confirmed order, payment, stock reservation, or shipping notice.
+  - type: input
+    id: reference
+    attributes:
+      label: Local order request reference
+      description: Enter the reference from your private downloaded file.
+    validations:
+      required: true
+  - type: textarea
+    id: products
+    attributes:
+      label: Product IDs and quantities
+      description: This data is public. Do not include personal or payment information.
+    validations:
+      required: true
+  - type: checkboxes
+    id: acknowledgement
+    attributes:
+      label: Acknowledgement
+      options:
+        - label: I understand that this public issue does not confirm an order and that personal details must not be posted here.
+          required: true

@@ -1,0 +1,38 @@
+name: Review suggestion
+description: Suggest a product review for admin moderation.
+title: "Review suggestion: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue and its contents are public. Do not include your email, phone number, address, order number, payment details, or other personal information. Reviews are not published until a maintainer verifies and approves them.
+  - type: input
+    id: product-id
+    attributes:
+      label: Product ID
+    validations:
+      required: true
+  - type: dropdown
+    id: rating
+    attributes:
+      label: Rating
+      options:
+        - "1"
+        - "2"
+        - "3"
+        - "4"
+        - "5"
+    validations:
+      required: true
+  - type: input
+    id: review-title
+    attributes:
+      label: Review title
+    validations:
+      required: true
+  - type: textarea
+    id: review-body
+    attributes:
+      label: Review
+    validations:
+      required: true

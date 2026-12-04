@@ -1,0 +1,38 @@
+name: Validate content
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'public/data/**'
+      - 'public/assets/**'
+      - 'scripts/validate-products.js'
+      - 'scripts/generate-sitemap.js'
+      - 'scripts/generate-favicon.js'
+      - 'package.json'
+      - '.github/workflows/validate.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'public/data/**'
+      - 'public/assets/**'
+      - 'scripts/validate-products.js'
+      - 'scripts/generate-sitemap.js'
+      - 'scripts/generate-favicon.js'
+      - 'package.json'
+      - '.github/workflows/validate.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm run validate:content
+      - run: npm run build
